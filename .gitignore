@@ -1,0 +1,12 @@
+build/
+*.out
+*.vvp
+*.vcd
+*.wlf
+.vscode/
+.idea/
+*.bak
+*.tmp
+*.swp
+*~
+.DS_Store
